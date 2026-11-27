@@ -33,6 +33,9 @@ yarn-error.log*
 .vercel
 next-env.d.ts
 /dist/
+/gh-pages/
+/deployment-stage/
+/deployment.tar.gz
 /.wrangler/
 /outputs/
 /work/
